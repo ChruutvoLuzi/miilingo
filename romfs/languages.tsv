@@ -1,0 +1,7 @@
+# One language per line: code, its name in English, its name in German, flag.
+# Flags: uk, rows:<top>,<middle>,<bottom> or columns:<left>,<middle>,<right> (RRGGBB).
+code	en	de	flag
+en	English	Englisch	uk
+de	German	Deutsch	rows:000000,DD0000,FFCE00
+it	Italian	Italienisch	columns:009246,FFFFFF,CE2B37
+fr	French	Französisch	columns:0055A4,FFFFFF,EF4135

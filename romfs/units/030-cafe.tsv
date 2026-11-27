@@ -1,0 +1,31 @@
+kind	en	de	it	fr
+title	At the café	Im Café	Al bar	Au café
+level	A1
+word	I would like	ich möchte	vorrei	je voudrais
+word	a	ein	un	un
+word	the coffee	der Kaffee	il caffè	le café
+word	the tea	der Tee	il tè	le thé
+word	the water	das Wasser	l'acqua	l'eau
+word	the milk	die Milch	il latte	le lait
+word	with	mit	con	avec
+word	or	oder	o	ou
+word	the bill	die Rechnung	il conto	l'addition
+word	good	gut	buono	bon
+sentence	I would like a coffee, please.	Ich möchte einen Kaffee, bitte.	Vorrei un caffè, per favore.	Je voudrais un café, s'il vous plaît.
+sentence	A tea with milk, please.	Einen Tee mit Milch, bitte.	Un tè con latte, per favore.	Un thé avec du lait, s'il vous plaît.
+sentence	The coffee is good.	Der Kaffee ist gut.	Il caffè è buono.	Le café est bon.
+sentence	The bill, please.	Die Rechnung, bitte.	Il conto, per favore.	L'addition, s'il vous plaît.
+sentence	Is the tea good?	Ist der Tee gut?	Il tè è buono?	Le thé est bon?
+sentence	The milk is not good.	Die Milch ist nicht gut.	Il latte non è buono.	Le lait n'est pas bon.
+sentence	Water, please.	Wasser, bitte.	Acqua, per favore.	De l'eau, s'il vous plaît.
+sentence	A coffee and the bill, please.	Einen Kaffee und die Rechnung, bitte.	Un caffè e il conto, per favore.	Un café et l'addition, s'il vous plaît.
+sentence	This is not my coffee.	Das ist nicht mein Kaffee.	Questo non è il mio caffè.	Ce n'est pas mon café.
+sentence	Water or tea?	Wasser oder Tee?	Acqua o tè?	De l'eau ou du thé?
+sentence	No thank you, I would like a tea.	Nein danke, ich möchte einen Tee.	No grazie, vorrei un tè.	Non merci, je voudrais un thé.
+sentence	My friend would like a coffee.	Mein Freund möchte einen Kaffee.	Il mio amico vorrebbe un caffè.	Mon ami voudrait un café.
+sentence	I would like a coffee with milk.	Ich möchte einen Kaffee mit Milch.	Vorrei un caffè con latte.	Je voudrais un café avec du lait.
+sentence	Thank you, the tea is good.	Danke, der Tee ist gut.	Grazie, il tè è buono.	Merci, le thé est bon.
+# The sentences below are from Tatoeba (tatoeba.org), licence CC BY 2.0 FR. The line
+# above each one gives the Tatoeba number and the author of each text, in column order.
+# 1080170 shekitten, 1080150 Espi, 1080178 Guybrush88, 1080207 manuk7
+sentence	Coffee or tea?	Kaffee oder Tee?	Caffè o tè?	Café ou thé?

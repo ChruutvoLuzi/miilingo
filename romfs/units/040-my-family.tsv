@@ -1,0 +1,31 @@
+kind	en	de	it	fr
+title	My family	Meine Familie	La mia famiglia	Ma famille
+level	A1
+word	I have	ich habe	ho	j'ai
+word	you have	du hast	hai	tu as
+word	the brother	der Bruder	il fratello	le frère
+word	the sister	die Schwester	la sorella	la sœur
+word	the mother	die Mutter	la madre	la mère
+word	the father	der Vater	il padre	le père
+word	the child	das Kind	il bambino	l'enfant
+word	one	eins	uno	un
+word	two	zwei	due	deux
+word	three	drei	tre	trois
+sentence	I have a brother.	Ich habe einen Bruder.	Ho un fratello.	J'ai un frère.
+sentence	My mother is from Berlin.	Meine Mutter ist aus Berlin.	Mia madre è di Berlino.	Ma mère est de Berlin.
+sentence	Do you have a brother?	Hast du einen Bruder?	Hai un fratello?	Tu as un frère?
+sentence	I have two brothers.	Ich habe zwei Brüder.	Ho due fratelli.	J'ai deux frères.
+sentence	I have three sisters.	Ich habe drei Schwestern.	Ho tre sorelle.	J'ai trois sœurs.
+sentence	The child is my brother.	Das Kind ist mein Bruder.	Il bambino è mio fratello.	L'enfant est mon frère.
+sentence	This is my mother.	Das ist meine Mutter.	Questa è mia madre.	C'est ma mère.
+sentence	My father is from Rome.	Mein Vater ist aus Rom.	Mio padre è di Roma.	Mon père est de Rome.
+sentence	I have a child.	Ich habe ein Kind.	Ho un bambino.	J'ai un enfant.
+sentence	One, two, three!	Eins, zwei, drei!	Uno, due, tre!	Un, deux, trois!
+sentence	I have a brother and a sister.	Ich habe einen Bruder und eine Schwester.	Ho un fratello e una sorella.	J'ai un frère et une sœur.
+sentence	You have my coffee!	Du hast meinen Kaffee!	Hai il mio caffè!	Tu as mon café!
+sentence	The man is my father.	Der Mann ist mein Vater.	L'uomo è mio padre.	L'homme est mon père.
+sentence	I do not have a sister.	Ich habe keine Schwester.	Non ho una sorella.	Je n'ai pas de sœur.
+# The sentences below are from Tatoeba (tatoeba.org), licence CC BY 2.0 FR. The line
+# above each one gives the Tatoeba number and the author of each text, in column order.
+# 249763 adjusting, 356572 MUIRIEL, 541873 Shishir, 7945 sacredceltic
+sentence	I have two brothers and one sister.	Ich habe zwei Brüder und eine Schwester.	Ho due fratelli e una sorella.	J'ai deux frères et une sœur.

@@ -1,0 +1,31 @@
+kind	en	de	it	fr
+title	My things	Meine Sachen	Le mie cose	Mes affaires
+level	A1
+word	the car	das Auto	la macchina	la voiture
+word	the book	das Buch	il libro	le livre
+word	the bag	die Tasche	la borsa	le sac
+word	red	rot	rosso	rouge
+word	blue	blau	blu	bleu
+word	black	schwarz	nero	noir
+word	new	neu	nuovo	nouveau
+word	old	alt	vecchio	vieux
+word	also	auch	anche	aussi
+word	we have	wir haben	abbiamo	nous avons
+sentence	My car is red.	Mein Auto ist rot.	La mia macchina è rossa.	Ma voiture est rouge.
+sentence	I have a new book.	Ich habe ein neues Buch.	Ho un libro nuovo.	J'ai un nouveau livre.
+sentence	We have a new car.	Wir haben ein neues Auto.	Abbiamo una macchina nuova.	Nous avons une nouvelle voiture.
+sentence	My bag is black.	Meine Tasche ist schwarz.	La mia borsa è nera.	Mon sac est noir.
+sentence	The car is old, but good.	Das Auto ist alt, aber gut.	La macchina è vecchia, ma buona.	La voiture est vieille, mais bonne.
+sentence	Where is my bag?	Wo ist meine Tasche?	Dov'è la mia borsa?	Où est mon sac?
+sentence	Is this your book?	Ist das dein Buch?	Questo è il tuo libro?	C'est ton livre?
+sentence	I also have a blue bag.	Ich habe auch eine blaue Tasche.	Ho anche una borsa blu.	J'ai aussi un sac bleu.
+sentence	We have two children.	Wir haben zwei Kinder.	Abbiamo due bambini.	Nous avons deux enfants.
+sentence	The red car is expensive.	Das rote Auto ist teuer.	La macchina rossa è cara.	La voiture rouge est chère.
+sentence	I like the blue bag.	Ich mag die blaue Tasche.	Mi piace la borsa blu.	J'aime le sac bleu.
+sentence	My father has an old car.	Mein Vater hat ein altes Auto.	Mio padre ha una macchina vecchia.	Mon père a une vieille voiture.
+sentence	My car is also black.	Mein Auto ist auch schwarz.	Anche la mia macchina è nera.	Ma voiture est aussi noire.
+sentence	I need a new bag.	Ich brauche eine neue Tasche.	Ho bisogno di una borsa nuova.	J'ai besoin d'un nouveau sac.
+# The sentences below are from Tatoeba (tatoeba.org), licence CC BY 2.0 FR. The line
+# above each one gives the Tatoeba number and the author of each text, in column order.
+# 18275 CK, 342110 lilygilder, 386850 Pharamp, 342114 sysko
+sentence	The sky is blue.	Der Himmel ist blau.	Il cielo è blu.	Le ciel est bleu.

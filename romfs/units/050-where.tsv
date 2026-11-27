@@ -1,0 +1,32 @@
+kind	en	de	it	fr
+title	Where is it?	Wo ist das?	Dov'è?	Où est-ce?
+level	A1
+word	where is	wo ist	dov'è	où est
+word	here	hier	qui	ici
+word	there	dort	là	là
+word	he has	er hat	lui ha	il a
+word	she is	sie ist	lei è	elle est
+word	the station	der Bahnhof	la stazione	la gare
+word	the house	das Haus	la casa	la maison
+word	big	groß	grande	grand
+word	small	klein	piccolo	petit
+word	very	sehr	molto	très
+sentence	Where is the station?	Wo ist der Bahnhof?	Dov'è la stazione?	Où est la gare?
+sentence	The station is there.	Der Bahnhof ist dort.	La stazione è là.	La gare est là.
+sentence	Where is my friend?	Wo ist mein Freund?	Dov'è il mio amico?	Où est mon ami?
+sentence	I am here.	Ich bin hier.	Sono qui.	Je suis ici.
+sentence	The house is small.	Das Haus ist klein.	La casa è piccola.	La maison est petite.
+sentence	The station is very big.	Der Bahnhof ist sehr groß.	La stazione è molto grande.	La gare est très grande.
+sentence	My friend is there.	Mein Freund ist dort.	Il mio amico è là.	Mon ami est là.
+sentence	My house is very small.	Mein Haus ist sehr klein.	La mia casa è molto piccola.	Ma maison est très petite.
+sentence	He has a big house.	Er hat ein großes Haus.	Lui ha una casa grande.	Il a une grande maison.
+sentence	She is from Rome.	Sie ist aus Rom.	Lei è di Roma.	Elle est de Rome.
+sentence	She is not here.	Sie ist nicht hier.	Lei non è qui.	Elle n'est pas ici.
+sentence	He has two brothers.	Er hat zwei Brüder.	Lui ha due fratelli.	Il a deux frères.
+sentence	Where are you?	Wo bist du?	Dove sei?	Où es-tu?
+# The sentences below are from Tatoeba (tatoeba.org), licence CC BY 2.0 FR. The line
+# above each one gives the Tatoeba number and the author of each text, in column order.
+# 2758392 Ricardo14, 2216322 Esperantostern, 2758391 Guybrush88, 2205953 Ploomich
+sentence	Where is the woman?	Wo ist die Frau?	Dov'è la donna?	Où est la femme?
+# 464308 lukaszpp, 554573 MUIRIEL, 791103 Pharamp, 474071 sacredceltic
+sentence	Very good, thank you.	Sehr gut, danke.	Molto bene, grazie.	Très bien, merci.

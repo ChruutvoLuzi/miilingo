@@ -1,0 +1,32 @@
+kind	en	de	it	fr
+title	Eating and drinking	Essen und Trinken	Mangiare e bere	Manger et boire
+level	A1
+word	I eat	ich esse	mangio	je mange
+word	I drink	ich trinke	bevo	je bois
+word	I like	ich mag	mi piace	j'aime
+word	the cheese	der Käse	il formaggio	le fromage
+word	the fish	der Fisch	il pesce	le poisson
+word	the meat	das Fleisch	la carne	la viande
+word	I am hungry	ich habe Hunger	ho fame	j'ai faim
+word	hot	heiß	caldo	chaud
+word	cold	kalt	freddo	froid
+word	but	aber	ma	mais
+sentence	Are you hungry?	Hast du Hunger?	Hai fame?	Tu as faim?
+sentence	I like cheese.	Ich mag Käse.	Mi piace il formaggio.	J'aime le fromage.
+sentence	I eat fish, but not meat.	Ich esse Fisch, aber kein Fleisch.	Mangio pesce, ma non carne.	Je mange du poisson, mais pas de viande.
+sentence	The coffee is very hot.	Der Kaffee ist sehr heiß.	Il caffè è molto caldo.	Le café est très chaud.
+sentence	The meat is cold.	Das Fleisch ist kalt.	La carne è fredda.	La viande est froide.
+sentence	I drink tea with milk.	Ich trinke Tee mit Milch.	Bevo il tè con il latte.	Je bois du thé avec du lait.
+sentence	Do you like cheese?	Magst du Käse?	Ti piace il formaggio?	Tu aimes le fromage?
+sentence	Is the water hot?	Ist das Wasser heiß?	L'acqua è calda?	L'eau est chaude?
+sentence	The fish is good, but expensive.	Der Fisch ist gut, aber teuer.	Il pesce è buono, ma caro.	Le poisson est bon, mais cher.
+sentence	No, I am not hungry.	Nein, ich habe keinen Hunger.	No, non ho fame.	Non, je n'ai pas faim.
+sentence	I would like the fish, please.	Ich möchte den Fisch, bitte.	Vorrei il pesce, per favore.	Je voudrais le poisson, s'il vous plaît.
+sentence	I don't drink coffee.	Ich trinke keinen Kaffee.	Non bevo caffè.	Je ne bois pas de café.
+sentence	I am hungry, and you?	Ich habe Hunger, und du?	Ho fame, e tu?	J'ai faim, et toi?
+# The sentences below are from Tatoeba (tatoeba.org), licence CC BY 2.0 FR. The line
+# above each one gives the Tatoeba number and the author of each text, in column order.
+# 5858616 CK, 5862862 Pfirsichbaeumchen, 12341168 VPZ, 7411954 lbdx
+sentence	I don't eat fish.	Ich esse keinen Fisch.	Non mangio pesce.	Je ne mange pas de poisson.
+# 10121788 sundown, 8320531 MisterTrouser, 13287486 Guybrush88, 13364484 Adelpa
+sentence	The tea is cold.	Der Tee ist kalt.	Il tè è freddo.	Le thé est froid.

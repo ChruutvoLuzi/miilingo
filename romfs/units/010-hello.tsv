@@ -1,0 +1,28 @@
+kind	en	de	it	fr
+title	Hello	Hallo	Ciao	Bonjour
+level	A1
+word	hello	hallo	ciao	bonjour
+word	yes	ja	sì	oui
+word	no	nein	no	non
+word	please	bitte	per favore	s'il vous plaît
+word	thank you	danke	grazie	merci
+word	I am	ich bin	sono	je suis
+word	you are	du bist	sei	tu es
+word	and	und	e	et
+word	how are you?	wie geht's?	come stai?	comment ça va?
+word	fine	gut	bene	bien
+sentence	Hello, how are you?	Hallo, wie geht's?	Ciao, come stai?	Bonjour, comment ça va?
+sentence	Fine, thank you.	Gut, danke.	Bene, grazie.	Bien, merci.
+sentence	Hello, I am Anna.	Hallo, ich bin Anna.	Ciao, sono Anna.	Bonjour, je suis Anna.
+sentence	Are you Tom?	Bist du Tom?	Sei Tom?	Tu es Tom?
+sentence	Yes, I am Tom.	Ja, ich bin Tom.	Sì, sono Tom.	Oui, je suis Tom.
+sentence	No, I am Paul.	Nein, ich bin Paul.	No, sono Paul.	Non, je suis Paul.
+sentence	Yes, please.	Ja, bitte.	Sì, per favore.	Oui, s'il vous plaît.
+sentence	No, thank you.	Nein, danke.	No, grazie.	Non, merci.
+sentence	Fine, and you?	Gut, und du?	Bene, e tu?	Bien, et toi?
+sentence	I am Emma, and you?	Ich bin Emma, und du?	Sono Emma, e tu?	Je suis Emma, et toi?
+sentence	Thank you, Anna!	Danke, Anna!	Grazie, Anna!	Merci, Anna!
+sentence	Hello Paul, how are you?	Hallo Paul, wie geht's?	Ciao Paul, come stai?	Bonjour Paul, comment ça va?
+sentence	Yes and no.	Ja und nein.	Sì e no.	Oui et non.
+sentence	Hello, are you Emma?	Hallo, bist du Emma?	Ciao, sei Emma?	Bonjour, tu es Emma?
+sentence	Yes, please, and thank you!	Ja, bitte, und danke!	Sì, per favore, e grazie!	Oui, s'il vous plaît, et merci!

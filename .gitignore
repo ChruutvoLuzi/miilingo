@@ -1,0 +1,10 @@
+build/
+build-*/
+*.smdh
+*.elf
+samples/
+tatoeba/
+.venv/
+tools/
+DEVELOPMENT.md
+COURSE_DESIGN.md
